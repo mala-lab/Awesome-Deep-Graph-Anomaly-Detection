@@ -425,6 +425,8 @@ The outline corresponds to the taxonomy of methods in our [survey paper](https:/
 
 - [Lin2025] Conformal Graph-level Out-of-distribution Detection with Adaptive Data Augmentation in *WebConf*, 2025. [\[paper\]](https://openreview.net/pdf?id=qIareorXas)
 
+- [Lin2027] KU-GAD: Rethinking Semi-Supervised Graph Anomaly Detection with Known-Unlabeled Discrimination in *ICLR*, 2027. [\[paper\]](https://arxiv.org/abs/2612.36355)[\[code\]](https://github.com/ziyao-lin/KU-GAD)
+
 
 ## Graph Anomaly Measures
 <img src="Fig3.png" width=900 align=middle> <br />
